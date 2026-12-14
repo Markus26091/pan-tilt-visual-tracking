@@ -1,0 +1,6 @@
+attempt,loss_start_logged_s,redetection_logged_s,loss_duration_s,first_deadband_entry_after_detection_s,pan_command_held,tilt_command_held
+1,8.743890,13.274039,4.530149,0.000000,True,True
+2,18.951193,22.742087,3.790894,0.273001,True,True
+3,28.007389,31.607695,3.600306,0.000000,True,True
+4,37.622671,41.222905,3.600235,0.000000,True,True
+5,46.952119,49.752762,2.800643,0.000000,True,True
